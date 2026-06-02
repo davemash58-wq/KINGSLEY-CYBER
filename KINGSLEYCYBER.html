@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KINGSLEY CYBER</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #25D366; /* WhatsApp Green */
+            --dark-color: #333;
+            --light-color: #f4f4f9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .intro {
+            text-align: center;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1-fr));
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--primary-color);
+        }
+
+        .service-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        .service-card ul {
+            padding-left: 1.2rem;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin: 3rem 0;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--dark-color);
+            color: white;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .services-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KINGSLEY CYBER CAFE</h1>
+        <p>Haraka • Kuaminika • Kitaalamu</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="intro">
+            <h2>Okoa Muda Wako Leo!</h2>
+            <p>Sema kwaheri kwa foleni ndefu na usumbufu wa mtandao. Tunakusaidia kufanya maombi yote ya kiserikali (e-Citizen), masomo (HELB/KUCCPS), na huduma za kibiashara kwa urahisi sana.</p>
+        </div>
+
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <h3>💼 KRA & e-Citizen Services</h3>
+                <ul>
+                    <li><strong>KRA Returns Filing:</strong> Epuka faini za mwisho wa mwaka wa kifedha.</li>
+                    <li><strong>Good Conduct Applications:</strong> Maombi ya Cheti cha Tabia Njema.</li>
+                    <li><strong>e-Citizen Services:</strong> NTSA, NSSF, NHIF, na usajili wa biashara.</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>🎓 Elimu (HELB & KUCCPS)</h3>
+                <ul>
+                    <li><strong>First-Time HELB:</strong> Kwa wanafunzi wanaojiunga na Chuo/TVET mara ya kwanza.</li>
+                    <li><strong>Subsequent HELB:</strong> Maombi ya mkopo kwa wanaoendelea na masomo.</li>
+                    <li><strong>KUCCPS Placement:</strong> Uchaguzi na mabadiliko ya kozi/vyuo.</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <h3>📈 Biashara na Miradi</h3>
+                <ul>
+                    <li><strong>Business Plans:</strong> Mipango ya biashara kwa ajili ya mikopo na wawekezaji.</li>
+                    <li><strong>Project Proposals:</strong> Uandishi wa miradi na ripoti za kitaalamu.</li>
+                </ul>
+            </div>
+
+        </div>
+<h2 class="section-title">Bei Zetu za Huduma</h2> 
+    <div class="pricing-grid">
+      <!-- Card 1 --> 
+      <div class="price-card"> 
+        <div class="price-header">
+          <h4>KRA Returns</h4> 
+          <div class="price-amount">Ksh 150<span>/kuwasilisha</span></div>
+        </div>
+        <ul class="price-features"> 
+          <li>Filing ya kawaida (Nil)</li> 
+          <li>Employment income</li> 
+          <li>Uthibitisho wa risiti papo hapo</li>
+        </ul> 
+      </div> 
+      <!-- Card 2 (Highlighted/Popular) -->
+      <div class="price-card popular">
+        <div class="popular-badge">Inayopendwa zaidi</div>
+        <div class="price-header"> 
+          <h4>HELB & KUCCPS</h4> 
+          <div class="price-amount">Ksh 250<span>/ombi</span></div>
+        </div> 
+        <ul class="price-features">
+          <li>First-time au Subsequent applications</li> 
+          <li>Uchaguzi na mabadiliko ya kozi</li>
+          <li>Ushauri wa bure wa kupita sifa</li> 
+         </ul>
+      </div> 
+      <!-- Card 3 --> 
+      <div class="price-card"> 
+        <div class="price-header">
+                    <h4>Business Plans</h4>
+          <div class="price-amount">Ksh 600<span>/kuanzia</span></div> 
+         </div>
+        <ul class="price-features"> 
+          <li>Mipango kamili ya biashara</li>
+          <li>Project proposals za kitaalamu</li>
+          <li>Marekebisho (revisions) bure</li>
+        </ul> 
+      </div> 
+    </div>
+        <div class="cta-section">
+            <h2>Je, uko tayari kuanza?</h2>
+            <p>Bofya kitufe kilicho hapa chini utume ujumbe moja kwa moja kwenye WhatsApp yetu kwa huduma ya haraka.</p>
+            <a href="https://wa.me/254715108162?text=Habari,%20nahitaji%20msaada%20kuhusu%20huduma%20zenu." class="whatsapp-btn" target="_blank">
+                💬 Tuma Ujumbe WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Huduma Express Cyber. Mahali: Thika, Kenya.</p>
+    </footer>
+
+</body>
+</html>
